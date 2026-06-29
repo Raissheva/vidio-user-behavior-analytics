@@ -4,6 +4,22 @@ Exploratory Data Analysis (EDA) project conducted as part of the **Vidio Data An
 
 ---
 
+## 📊 Presentation Preview
+
+<p align="center">
+  <img src="images/vidio-data-analytics.png" alt="Presentation Cover" width="800"/>
+</p>
+
+---
+
+## 📑 Presentation Deck
+
+The complete business presentation can be accessed here:
+
+📊 [Presentation Deck](presentation/vidio-data-analytics.pdf)
+
+---
+
 ## 📌 Objectives
 
 This project aims to:
