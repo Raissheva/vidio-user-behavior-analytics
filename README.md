@@ -16,7 +16,7 @@ Exploratory Data Analysis (EDA) project conducted as part of the **Vidio Data An
 
 The complete business presentation can be accessed here:
 
-📊 [Presentation Deck](presentation/vidio-data-analytics.pdf)
+📊 [Presentation Deck](presentation/vidio-data-analytics-slides.pdf)
 
 ---
 
