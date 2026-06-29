@@ -40,8 +40,8 @@ This project aims to:
 │   └── exploratory_analysis.ipynb
 │
 ├── presentation/
-│   ├── vidio-data-analytics.pptx
-│   └── vidio-data-analytics.pdf
+│   ├── vidio-data-analytics-slides.pptx
+│   └── vidio-data-analytics-slides.pdf
 ├── sql/
 │   └── vidio-data-analytics.sql
 │
